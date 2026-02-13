@@ -1,0 +1,23 @@
+{
+  "users": [
+    {
+      "id": "ca34",
+      "name": "Zaid",
+      "email": "zmulla173@gmail.com",
+      "password": "786786"
+    },
+    {
+      "id": "1eac",
+      "name": "Zaid",
+      "email": "zmulla173@gmail.com",
+      "password": "786786"
+    }
+  ],
+  "todos": [
+    {
+      "id": "e75c",
+      "text": "262",
+      "done": false
+    }
+  ]
+}
